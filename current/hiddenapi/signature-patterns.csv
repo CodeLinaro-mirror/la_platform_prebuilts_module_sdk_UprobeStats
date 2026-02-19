@@ -1,0 +1,14 @@
+android/service/uprobestats/DynamicInstrumentationEvent
+android/service/uprobestats/DynamicInstrumentationEventSender
+android/service/uprobestats/DynamicInstrumentationEventService
+android/service/uprobestats/UprobestatsFrameworkInitializer
+android/uprobestats/mainline/flags/CustomFeatureFlags
+android/uprobestats/mainline/flags/FakeFeatureFlagsImpl
+android/uprobestats/mainline/flags/FeatureFlags
+android/uprobestats/mainline/flags/FeatureFlagsImpl
+android/uprobestats/mainline/flags/Flags
+com/android/uprobestats/Entry
+com/android/uprobestats/Event
+com/android/uprobestats/IUprobeStatsBridgeService
+com/android/uprobestats/IUprobeStatsEventListener
+com/android/uprobestats/Value
