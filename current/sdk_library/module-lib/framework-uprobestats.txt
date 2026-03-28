@@ -1,9 +1,0 @@
-// Signature format: 2.0
-package android.service.uprobestats {
-
-  public class UprobestatsFrameworkInitializer {
-    method public static void registerServiceWrappers();
-  }
-
-}
-
